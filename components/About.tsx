@@ -18,7 +18,7 @@ export default function About() {
         transition={{ duration: 0.8 }}
         viewport={{ once: true }}
       >
-        <h2 className="text-4xl md:text-[37px] font-medium leading-[1.25] -tracking-[0.05em] text-left max-w-[680px] initial={{ opacity: 0, y: 30 }}">
+        <h2 className="text-4xl md:text-[37px] font-medium leading-tight -tracking-[0.05em] text-left max-w-170 initial={{ opacity: 0, y: 30 }}">
           Hi, i&apos;m <span className="text-white">Zidan</span> 
           <span className="text-[#888] font-normal"> a creative frontend developer, web designer, and UI/UX designer based in</span> <span className="text-white">Bogor, Indonesia.</span> 
           <span className="text-[#888] font-normal"> Dedicated to creating seamless digital experiences through</span> <span className="text-white">minimalist</span> 
@@ -33,7 +33,7 @@ export default function About() {
         viewport={{ once: true }}
         className="mt-20 md:mt-20"
       >
-        <p className="text-4xl md:text-[37px] font-medium leading-[1.25] -tracking-[0.05em] text-left max-w-[680px]">
+        <p className="text-4xl md:text-[37px] font-medium leading-tight -tracking-[0.05em] text-left max-w-170">
             <span className="text-[#888] font-normal">Besides coding, I love playing around with </span>
             <span className="text-white">design, editing videos, photography, and videography.</span>
             <span className="text-[#888] font-normal"> When I&apos;m not glued to my laptop, you&apos;ll probably find me gaming or working out at the gym.</span>
@@ -42,7 +42,7 @@ export default function About() {
     </div>
 
     {/* Image */}
-    <div className="relative h-[500px] md:h-[650px] w-full rounded-[2.5rem] overflow-hidden bg-[#1a1a1a]">
+    <div className="relative h-125 md:h-162.5 w-full rounded-[2.5rem] overflow-hidden bg-[#1a1a1a]">
         <Image 
             src="/images/profile-red.jpg"
             alt="Zidan Profile"
